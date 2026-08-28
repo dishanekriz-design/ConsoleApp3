@@ -4,7 +4,7 @@ class Program
 {
     static void Main()
     {
-        string[] students = { "Student A.", "Student B.", "Student C.", "Student D. " };
+        string[] Students = { "Student A.", "Student B.", "Student C.", "Student D. " };
 
         int[,] scores = new int[4, 3];
         int[] totals = new int[4];
@@ -30,7 +30,7 @@ class Program
         for (int i = 0; i < students.Length; i++)
         {
             Console.WriteLine("{0,-12} {1,-8} {2,-8} {3,-8} {4,-8}",
-                students[i],
+                Students[i],
                 scores[i, 0],
                 scores[i, 1],
                 scores[i, 2],
